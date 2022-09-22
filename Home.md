@@ -8,6 +8,7 @@ A medida que avancemos en la asignatura, se irán añadiendo apartados y comenta
 
 # Autores
 * Rubén Montilla Fernández. [Github](https://github.com/RubiMonti)
+
 ![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/Logo-urjc.png?raw=true)
 
 # Licencia
