@@ -1,9 +1,14 @@
-Welcome to the Mecatronica-2022-2023 wiki!
+Bienvenidos a la wiki de Mecatronica-2022-2023
 
-# Primer encabezado de mi wiki (nivel 1)
+# Un poco sobre mi
 
-Esto es una prueba
+Soy un estudiante del grado de Ingeniería de Robotica Software que se imparte en la Universidad Rey Juan Carlos. Estoy en el cuarto año de carrera y este repositorio esta creado para la asignatura de Mecatrónica.
 
-**Este texto está en negrita**
+A medida que avancemos en la asignatura, se irán añadiendo apartados y comentarios sobre las clases prácticas y sobre los diferentes proyectos realizados.
 
+# Autores
+* Rubén Montilla Fernández. [Github](https://github.com/RubiMonti)
 ![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/Logo-urjc.png?raw=true)
+
+# Licencia
+![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/license.png?raw=true)
