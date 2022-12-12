@@ -27,6 +27,14 @@ Una vez definido, podemos dividir el algoritmo en casos para conseguir una máqu
 
 Una vez definida la máquina de estados simplemente definiremos cuando hay que cambiar cada estado y el movimmiento de los servos en cada estado. Para cambiar de estado nos fijaremos en el servo justamente anterior, así cuando el primer servo cambie de estado, el segundo servo cambiará al estado que justo acaba de dejar el primero de ellos. Así nos aseguramos que solo haya un servo en cada estado y no se sobreponen unos encima de otros.
 
+## Problemas encontrados
+
+Tras hacer las primeras pruebas, comprobamos que los diseños estaban bien encaminados pero tenían algunos errores leves. Al no disponer de tiempo para volver a imprimir las piezas, tuvimos que añadir elementos extra para lograr la sostenibilidad esperada.
+
+También nos encontramos con que al hacer pruebas con los servos, uno de ellos dejo de funcionar y tuvimos que adaptar nuestro algoritmo de cinco a cuatro servos.
+
+Al intentar realizar los cambios, encontramos que a pesar de que el algoritmo era funcional, también era difícilmente expandible así que decidimos cambiar las variables que teníamos a arrays de variables y a modificar los servos de manera iterativa para que así el código fuese facilmente expandible en caso de añadir nuevos nodos en un futuro.
+
 # Colaboradores
 Github del proyecto : [SnakeRobot](https://github.com/Blancasr/Mecatronica-Proyecto)
 
